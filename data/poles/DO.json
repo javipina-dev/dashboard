@@ -384,11 +384,15 @@
       ],
       [
        "2026-09",
-       299802
+       308695
+      ],
+      [
+       "2026-10",
+       381699
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -397,7 +401,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -778,10 +782,14 @@
       [
        "2026-09",
        62.6
+      ],
+      [
+       "2026-10",
+       70.7
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -790,7 +798,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -887,7 +895,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -984,7 +992,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -1233,7 +1241,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -1482,15 +1490,15 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
    "notes": [
     "lat/lon (18.62, -68.42) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 20 de 57 meses difieren del BCRD; diferencia máxima -8,893 personas en 2026-09 (2.97% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 19 de 57 meses difieren del BCRD; diferencia máxima +6 personas en 2026-02 (0.00% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
-    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-09 (n=93); hotel_occupancy_rate 2019-01→2026-09 (n=93); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
    ]
   },
@@ -1877,11 +1885,15 @@
       ],
       [
        "2026-09",
-       3084
+       2979
+      ],
+      [
+       "2026-10",
+       3875
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -1890,7 +1902,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -2271,10 +2283,14 @@
       [
        "2026-09",
        71.3
+      ],
+      [
+       "2026-10",
+       70.6
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -2283,7 +2299,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -2380,7 +2396,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -2477,7 +2493,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -2574,7 +2590,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -2671,7 +2687,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -2920,7 +2936,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -3169,16 +3185,16 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
    "notes": [
     "lat/lon (18.4, -68.9) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 23 de 57 meses difieren del BCRD; diferencia máxima +105 personas en 2026-09 (3.40% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 22 de 57 meses difieren del BCRD; diferencia máxima -7 personas en 2022-12 (0.08% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
     "hotel_occupancy_rate_mitur / share_foreign_guests usan la zona combinada 'Romana - Bayahíbe' del cuadro por zonas tradicionales, para que cubran el mismo territorio que hotel_occupancy_rate (ASONAHORES). La versión 'zonas MITUR' del mismo cuadro publica La Romana y Bayahíbe por separado; no se suman aquí porque son tasas y el archivo no da el ponderador.",
-    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-09 (n=93); hotel_occupancy_rate 2019-01→2026-09 (n=93); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_rooms_la_romana 2022-Q1→2026-Q3 (n=19); hotel_rooms_bayahibe 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_rooms_la_romana 2022-Q1→2026-Q3 (n=19); hotel_rooms_bayahibe 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
    ]
   },
@@ -3565,11 +3581,15 @@
       ],
       [
        "2026-09",
-       16734
+       16970
+      ],
+      [
+       "2026-10",
+       19878
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -3578,7 +3598,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -3959,10 +3979,14 @@
       [
        "2026-09",
        45.0
+      ],
+      [
+       "2026-10",
+       47.5
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -3971,7 +3995,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -4068,7 +4092,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -4165,7 +4189,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -4414,7 +4438,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -4663,15 +4687,15 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
    "notes": [
     "lat/lon (19.79, -70.69) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 18 de 57 meses difieren del BCRD; diferencia máxima -236 personas en 2026-09 (1.41% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 17 de 57 meses difieren del BCRD; diferencia máxima -22 personas en 2025-05 (0.14% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
-    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-09 (n=93); hotel_occupancy_rate 2019-01→2026-09 (n=93); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
    ]
   },
@@ -5059,10 +5083,14 @@
       [
        "2026-09",
        39.0
+      ],
+      [
+       "2026-10",
+       45.6
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -5071,7 +5099,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -5168,7 +5196,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -5265,7 +5293,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -5514,7 +5542,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -5763,14 +5791,14 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
    "notes": [
     "lat/lon (19.75, -70.46) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
-    "Cobertura extraída: hotel_occupancy_rate 2019-01→2026-09 (n=93); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: arrivals_air_nonresident (el polo no tiene aeropuerto propio; sus visitantes entran por otros aeropuertos y la fuente no publica llegadas por destino de hospedaje)."
    ]
   },
@@ -6157,11 +6185,15 @@
       ],
       [
        "2026-09",
-       3658
+       3799
+      ],
+      [
+       "2026-10",
+       3942
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -6170,7 +6202,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -6551,10 +6583,14 @@
       [
        "2026-09",
        65.3
+      ],
+      [
+       "2026-10",
+       61.0
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -6563,7 +6599,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -6660,7 +6696,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -6757,7 +6793,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -7006,7 +7042,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -7255,15 +7291,15 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
    "notes": [
     "lat/lon (19.26, -69.43) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 10 de 57 meses difieren del BCRD; diferencia máxima -141 personas en 2026-09 (3.85% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 9 de 57 meses difieren del BCRD; diferencia máxima -3 personas en 2022-12 (0.05% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06, 2020-07, 2020-08, 2020-09, 2020-10 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
-    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-09 (n=93); hotel_occupancy_rate 2019-01→2026-09 (n=93); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
    ]
   },
@@ -7650,11 +7686,15 @@
       ],
       [
        "2026-09",
-       149479
+       131957
+      ],
+      [
+       "2026-10",
+       150966
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -7663,7 +7703,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -8043,11 +8083,15 @@
       ],
       [
        "2026-09",
-       147307
+       130121
+      ],
+      [
+       "2026-10",
+       149374
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -8056,7 +8100,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -8436,11 +8480,15 @@
       ],
       [
        "2026-09",
-       2172
+       1836
+      ],
+      [
+       "2026-10",
+       1592
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -8449,7 +8497,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -8830,10 +8878,14 @@
       [
        "2026-09",
        49.2
+      ],
+      [
+       "2026-10",
+       56.7
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -8842,7 +8894,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -8939,7 +8991,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -9036,7 +9088,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -9285,7 +9337,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -9534,16 +9586,16 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
    "notes": [
     "lat/lon (18.48, -69.93) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 57 de 57 meses difieren del BCRD; diferencia máxima +19,359 personas en 2026-09 (12.95% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 57 de 57 meses difieren del BCRD; diferencia máxima +4,523 personas en 2023-07 (2.16% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "MITUR no desglosa La Isabela ni María Montez (los agrupa en 'Resto'), por lo que esos aeropuertos solo se corroboran parcialmente.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
-    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-09 (n=93); arrivals_air_nonresident_las_americas 2019-01→2026-09 (n=93); arrivals_air_nonresident_la_isabela 2019-01→2026-09 (n=93); hotel_occupancy_rate 2019-01→2026-09 (n=93); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); arrivals_air_nonresident_las_americas 2019-01→2026-10 (n=94); arrivals_air_nonresident_la_isabela 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
    ]
   },
@@ -9931,10 +9983,14 @@
       [
        "2026-09",
        49.0
+      ],
+      [
+       "2026-10",
+       59.8
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -9943,7 +9999,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -10040,7 +10096,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -10137,7 +10193,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -10386,7 +10442,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -10635,14 +10691,14 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
    "notes": [
     "lat/lon (18.44, -69.64) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06, 2020-07, 2020-08 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
-    "Cobertura extraída: hotel_occupancy_rate 2019-01→2026-09 (n=93); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: arrivals_air_nonresident (el polo no tiene aeropuerto propio; sus visitantes entran por otros aeropuertos y la fuente no publica llegadas por destino de hospedaje)."
    ]
   },
@@ -11029,11 +11085,15 @@
       ],
       [
        "2026-09",
-       61032
+       58899
+      ],
+      [
+       "2026-10",
+       66655
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -11042,7 +11102,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -11423,10 +11483,14 @@
       [
        "2026-09",
        44.9
+      ],
+      [
+       "2026-10",
+       52.4
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -11435,7 +11499,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -11532,7 +11596,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -11629,7 +11693,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -11878,7 +11942,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -12127,15 +12191,15 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
    "notes": [
     "lat/lon (19.45, -70.7) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 26 de 57 meses difieren del BCRD; diferencia máxima +2,133 personas en 2026-09 (3.49% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 25 de 57 meses difieren del BCRD; diferencia máxima -6 personas en 2025-04 (0.01% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
-    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-09 (n=93); hotel_occupancy_rate 2019-01→2026-09 (n=93); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
    ]
   },
@@ -12171,10 +12235,14 @@
       [
        "2026-09",
        51.0
+      ],
+      [
+       "2026-10",
+       56.1
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Asociación de Hoteles y Turismo de la República Dominicana (ASONAHORES), republicado por el BCRD",
       "title": "Tasa promedio de ocupación en establecimientos de alojamiento turístico según zonas (un archivo por año)",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -12183,7 +12251,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -12280,7 +12348,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -12377,7 +12445,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -12626,7 +12694,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -12875,7 +12943,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
@@ -12883,7 +12951,7 @@
     "lat/lon (18.99, -69.05) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
     "hotel_occupancy_rate_mitur / share_foreign_guests provienen de la versión 'zonas MITUR' del cuadro de actividad hotelera (la versión 'zonas tradicionales' no incluye esta zona).",
     "hotel_occupancy_rate solo existe desde 2026-05: ASONAHORES/BCRD añadió la columna Miches en el archivo de 2026 y los meses ene-abr 2026 vienen con '-' (sin dato), que se omiten. La serie MITUR de este polo (hotel_occupancy_rate_mitur) sí arranca en 2022-01.",
-    "Cobertura extraída: hotel_occupancy_rate 2026-05→2026-09 (n=5); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: hotel_occupancy_rate 2026-05→2026-10 (n=6); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: arrivals_air_nonresident (el polo no tiene aeropuerto propio; sus visitantes entran por otros aeropuertos y la fuente no publica llegadas por destino de hospedaje)."
    ]
   },
@@ -12987,7 +13055,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -13084,7 +13152,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -13333,7 +13401,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -13582,7 +13650,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
@@ -13881,10 +13949,14 @@
       [
        "2026-09",
        4
+      ],
+      [
+       "2026-10",
+       0
       ]
      ],
      "source": {
-      "last_period": "2026-09",
+      "last_period": "2026-10",
       "org": "Banco Central de la República Dominicana (BCRD); compilación MITUR desde sep-2021",
       "title": "Llegada mensual de pasajeros según residencia y aeropuerto utilizado, vía aérea (un archivo por año) - bloque 'NO RESIDENTES'",
       "page_url": "https://www.bancentral.gov.do/a/d/2537-sector-turismo",
@@ -13893,7 +13965,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -13990,7 +14062,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -14087,7 +14159,7 @@
       "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -14336,7 +14408,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     },
     {
@@ -14585,7 +14657,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-24"
+      "retrieved": "2026-11-30"
      }
     }
    ],
@@ -14594,7 +14666,7 @@
     "MITUR no desglosa La Isabela ni María Montez (los agrupa en 'Resto'), por lo que esos aeropuertos solo se corroboran parcialmente.",
     "hotel_occupancy_rate_mitur / share_foreign_guests provienen de la versión 'zonas MITUR' del cuadro de actividad hotelera (la versión 'zonas tradicionales' no incluye esta zona).",
     "arrivals_air_nonresident empieza en 2021-01 porque los archivos del BCRD de 2019 y 2020 no traen la fila MARÍA MONTEZ (solo aparece desde el archivo de 2021). Casi todos los meses valen 0: son ceros publicados (el aeropuerto María Montez, Barahona, prácticamente no recibe vuelos comerciales internacionales; 4 no residentes en todo 2021, 21 en ene-jul 2026). No hay serie de ocupación de ASONAHORES/BCRD para este polo, ni columna para Pedernales/Cabo Rojo en ninguna de las tres fuentes, así que el nuevo desarrollo de Cabo Rojo no es medible aquí.",
-    "Cobertura extraída: arrivals_air_nonresident 2021-01→2026-09 (n=69); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
+    "Cobertura extraída: arrivals_air_nonresident 2021-01→2026-10 (n=70); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: hotel_occupancy_rate (la zona no aparece en el cuadro de ASONAHORES/BCRD)."
    ]
   }
@@ -14612,7 +14684,7 @@
   "Las llegadas aéreas de MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01) se usaron solo para corroborar la serie del BCRD; las diferencias encontradas se anotan en cada polo. MITUR no desglosa La Isabela ni María Montez (van en 'Resto').",
   "Los archivos del BCRD con año en el nombre (lleg_total_YYYY.xls, turismo_ocupacion_YYYY.xls) cambian cada enero y el BCRD re-publica los años anteriores: conviene volver a descargar todo en cada corrida mensual. Las cifras del año en curso están 'sujetas a rectificación'.",
   "Miches y Barahona-Pedernales aparecen con habitaciones/hoteles en el cuadro de zonas MITUR (Miches también con ocupación de ASONAHORES desde 2026-05), por lo que se incluyen esas series aunque sean polos emergentes con muy pocos establecimientos.",
-  "Validación (a): la suma de los 8 aeropuertos del bloque NO RESIDENTES coincide con la serie nacional arrivals_air_nonresident en 59 de 93 meses (2019-01..2026-09); difieren 34 meses, todos de 2022 en adelante y todos por +/-1 o +/-2 personas (máximo +2 en 2022-12: suma 765,937 vs nacional 765,935). La causa es SOLO el redondeo: desde 2022 el BCRD publica cifras ponderadas con decimales, y aquí se redondea cada aeropuerto por separado mientras la serie nacional redondea el total. Comprobado a precisión completa contra la propia fila 'NO RESIDENTES' del archivo: la suma de los aeropuertos la reproduce exactamente en los 93 meses (0 discrepancias), de modo que el desglose por aeropuerto es exhaustivo y no falta ningún aeropuerto.",
+  "Validación (a): la suma de los 8 aeropuertos del bloque NO RESIDENTES coincide con la serie nacional arrivals_air_nonresident en 59 de 94 meses (2019-01..2026-10); difieren 35 meses, todos de 2022 en adelante y todos por +/-1 o +/-2 personas (máximo +2 en 2022-12: suma 765,937 vs nacional 765,935). La causa es SOLO el redondeo: desde 2022 el BCRD publica cifras ponderadas con decimales, y aquí se redondea cada aeropuerto por separado mientras la serie nacional redondea el total. Comprobado a precisión completa contra la propia fila 'NO RESIDENTES' del archivo: la suma de los aeropuertos la reproduce exactamente en los 94 meses (0 discrepancias), de modo que el desglose por aeropuerto es exhaustivo y no falta ningún aeropuerto.",
   "Validación (b): la suma de TODAS las columnas de zona de 'Habitaciones por zona' reproduce exactamente la serie nacional hotel_rooms en los 19 trimestres (2022-Q1..2026-Q3), incluido el valor de 2026-Q3 (82,040 habitaciones). Los polos de este archivo cubren 79,330 de esas habitaciones en 2026-Q3; las restantes están en las columnas Cabrera (10), resto (2,700), que MITUR no asigna a ninguno de los polos construidos aquí."
  ]
 }

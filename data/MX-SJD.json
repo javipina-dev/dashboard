@@ -580,17 +580,21 @@
     [
      "2026-09",
      167970
+    ],
+    [
+     "2026-10",
+     310431
     ]
    ],
    "source": {
     "org": "Agencia Federal de Aviación Civil (AFAC), SICT",
     "title": "Estadística Operacional de Aeropuertos / Statistics by Airport 2006-2026 (pasajeros, servicio regular y fletamento)",
     "page_url": "https://www.gob.mx/afac/acciones-y-programas/estadisticas-280404",
-    "file_url": "https://www.gob.mx/cms/uploads/attachment/file/1112825/producto-aeropuertos-2006-2026-sep-27102026.xlsx",
+    "file_url": "https://www.gob.mx/cms/uploads/attachment/file/1118398/producto-aeropuertos-2006-2026-oct-27112026.xlsx",
     "format": "xlsx",
     "update_frequency": "mensual",
     "release_lag": "~4 semanas (jul-2026 publicado 27-ago-2026)",
-    "last_period": "2026-09",
+    "last_period": "2026-10",
     "retrieved": "2026-09-17",
     "access_method": "Scrape gob.mx AFAC 'estadisticas-280404' page for link 'producto-aeropuerto-2006-*.xlsx'; download with UA 'curl/x' (browser UA gets Akamai JS challenge); parse xl/pivotCache/pivotCacheRecords1.xml (fields OPCIONES=PASAJEROS, TIPO, AÑO, GRUPO, AEROPUERTO, ENE..DIC)."
    }
@@ -973,17 +977,21 @@
     [
      "2026-09",
      208019
+    ],
+    [
+     "2026-10",
+     212480
     ]
    ],
    "source": {
     "org": "Agencia Federal de Aviación Civil (AFAC), SICT",
     "title": "Estadística Operacional de Aeropuertos / Statistics by Airport 2006-2026 (pasajeros, servicio regular y fletamento)",
     "page_url": "https://www.gob.mx/afac/acciones-y-programas/estadisticas-280404",
-    "file_url": "https://www.gob.mx/cms/uploads/attachment/file/1112825/producto-aeropuertos-2006-2026-sep-27102026.xlsx",
+    "file_url": "https://www.gob.mx/cms/uploads/attachment/file/1118398/producto-aeropuertos-2006-2026-oct-27112026.xlsx",
     "format": "xlsx",
     "update_frequency": "mensual",
     "release_lag": "~4 semanas (jul-2026 publicado 27-ago-2026)",
-    "last_period": "2026-09",
+    "last_period": "2026-10",
     "retrieved": "2026-09-17",
     "access_method": "Scrape gob.mx AFAC 'estadisticas-280404' page for link 'producto-aeropuerto-2006-*.xlsx'; download with UA 'curl/x' (browser UA gets Akamai JS challenge); parse xl/pivotCache/pivotCacheRecords1.xml (fields OPCIONES=PASAJEROS, TIPO, AÑO, GRUPO, AEROPUERTO, ENE..DIC)."
    }
@@ -2794,7 +2802,7 @@
    "data": [
     [
      "2019-Q1",
-     149.77
+     150.43
     ],
     [
      "2019-Q2",
@@ -2810,11 +2818,11 @@
     ],
     [
      "2020-Q1",
-     288.4
+     289.36
     ],
     [
      "2020-Q2",
-     118.2
+     120.79
     ],
     [
      "2020-Q3",
@@ -2850,7 +2858,7 @@
     ],
     [
      "2022-Q3",
-     160.65
+     160.58
     ],
     [
      "2022-Q4",
@@ -2858,7 +2866,7 @@
     ],
     [
      "2023-Q1",
-     206.78
+     207.88
     ],
     [
      "2023-Q2",
@@ -2870,15 +2878,15 @@
     ],
     [
      "2023-Q4",
-     218.22
+     218.72
     ],
     [
      "2024-Q1",
-     229.19
+     229.65
     ],
     [
      "2024-Q2",
-     395.07
+     395.8
     ],
     [
      "2024-Q3",
@@ -2890,11 +2898,11 @@
     ],
     [
      "2025-Q1",
-     398.69
+     400.24
     ],
     [
      "2025-Q2",
-     503.81
+     510.88
     ],
     [
      "2025-Q3",
@@ -2906,22 +2914,26 @@
     ],
     [
      "2026-Q1",
-     293.09
+     288.65
     ],
     [
      "2026-Q2",
-     255.7
+     286.12
+    ],
+    [
+     "2026-Q3",
+     252.27
     ]
    ],
    "source": {
     "org": "Secretaría de Economía – Dirección General de Inversión Extranjera / CNIE",
-    "title": "Información estadística de flujos de IED hacia México por entidad federativa y actividad económica (cifras actualizadas, SCIAN 2023; último trimestre 2026-2 de cifras originalmente publicadas: https://www.gob.mx/cms/uploads/attachment/file/1100601/2026_2T_Flujos_EF_OR_11A.xlsx)",
+    "title": "Información estadística de flujos de IED hacia México por entidad federativa y actividad económica (cifras actualizadas, SCIAN 2023; último trimestre 2026-3 de cifras originalmente publicadas: https://www.gob.mx/cms/uploads/attachment/file/1118390/2026_3T_Flujos_EF_OR_11A.xlsx)",
     "page_url": "https://www.gob.mx/se/acciones-y-programas/competitividad-y-normatividad-inversion-extranjera-directa",
-    "file_url": "https://www.gob.mx/cms/uploads/attachment/file/1100602/2026_2T_Flujos_EF_AC_5.xlsx",
+    "file_url": "https://www.gob.mx/cms/uploads/attachment/file/1118387/2026_3T_Flujos_EF_AC_3.xlsx",
     "format": "xlsx",
     "update_frequency": "trimestral",
     "release_lag": "~7 semanas (2T-2026 publicado ago-2026)",
-    "last_period": "2026-Q2",
+    "last_period": "2026-Q3",
     "retrieved": "2026-09-17",
     "access_method": "Scrape SE IED page for '*_Flujos_EF_AC*.xlsx' (UA curl); sheet 'EF por Actividad Económica'; state row = total, row '721 Servicios de alojamiento temporal' below it; values are YTD cumulative -> quarterly flow = YTD(Qn) - YTD(Qn-1). Also on datos.gob.mx (datastore resource ed8f888c-7d1a-4063-b18d-934bbe644025), which lags one quarter."
    }
@@ -2951,11 +2963,11 @@
     ],
     [
      "2020-Q1",
-     174.03
+     175.0
     ],
     [
      "2020-Q2",
-     67.79
+     70.38
     ],
     [
      "2020-Q3",
@@ -2999,7 +3011,7 @@
     ],
     [
      "2023-Q1",
-     180.78
+     181.88
     ],
     [
      "2023-Q2",
@@ -3011,15 +3023,15 @@
     ],
     [
      "2023-Q4",
-     220.34
+     220.83
     ],
     [
      "2024-Q1",
-     198.34
+     198.8
     ],
     [
      "2024-Q2",
-     372.55
+     373.29
     ],
     [
      "2024-Q3",
@@ -3035,7 +3047,7 @@
     ],
     [
      "2025-Q2",
-     276.91
+     281.15
     ],
     [
      "2025-Q3",
@@ -3047,22 +3059,26 @@
     ],
     [
      "2026-Q1",
-     262.17
+     257.74
     ],
     [
      "2026-Q2",
-     249.73
+     266.19
+    ],
+    [
+     "2026-Q3",
+     254.23
     ]
    ],
    "source": {
     "org": "Secretaría de Economía – Dirección General de Inversión Extranjera / CNIE",
-    "title": "Información estadística de flujos de IED hacia México por entidad federativa y actividad económica (cifras actualizadas, SCIAN 2023; último trimestre 2026-2 de cifras originalmente publicadas: https://www.gob.mx/cms/uploads/attachment/file/1100601/2026_2T_Flujos_EF_OR_11A.xlsx)",
+    "title": "Información estadística de flujos de IED hacia México por entidad federativa y actividad económica (cifras actualizadas, SCIAN 2023; último trimestre 2026-3 de cifras originalmente publicadas: https://www.gob.mx/cms/uploads/attachment/file/1118390/2026_3T_Flujos_EF_OR_11A.xlsx)",
     "page_url": "https://www.gob.mx/se/acciones-y-programas/competitividad-y-normatividad-inversion-extranjera-directa",
-    "file_url": "https://www.gob.mx/cms/uploads/attachment/file/1100602/2026_2T_Flujos_EF_AC_5.xlsx",
+    "file_url": "https://www.gob.mx/cms/uploads/attachment/file/1118387/2026_3T_Flujos_EF_AC_3.xlsx",
     "format": "xlsx",
     "update_frequency": "trimestral",
     "release_lag": "~7 semanas (2T-2026 publicado ago-2026)",
-    "last_period": "2026-Q2",
+    "last_period": "2026-Q3",
     "retrieved": "2026-09-17",
     "access_method": "Scrape SE IED page for '*_Flujos_EF_AC*.xlsx' (UA curl); sheet 'EF por Actividad Económica'; state row = total, row '721 Servicios de alojamiento temporal' below it; values are YTD cumulative -> quarterly flow = YTD(Qn) - YTD(Qn-1). Also on datos.gob.mx (datastore resource ed8f888c-7d1a-4063-b18d-934bbe644025), which lags one quarter."
    }
