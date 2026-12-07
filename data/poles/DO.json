@@ -401,7 +401,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -798,7 +798,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -892,10 +892,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -989,10 +989,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -1241,7 +1241,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -1490,13 +1490,13 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
    "notes": [
     "lat/lon (18.62, -68.42) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 19 de 57 meses difieren del BCRD; diferencia máxima +6 personas en 2026-02 (0.00% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 19 de 58 meses difieren del BCRD; diferencia máxima +6 personas en 2026-02 (0.00% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
     "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
@@ -1902,7 +1902,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -2299,7 +2299,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -2393,10 +2393,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -2490,10 +2490,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -2587,10 +2587,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -2684,10 +2684,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -2936,7 +2936,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -3185,13 +3185,13 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
    "notes": [
     "lat/lon (18.4, -68.9) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 22 de 57 meses difieren del BCRD; diferencia máxima -7 personas en 2022-12 (0.08% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 22 de 58 meses difieren del BCRD; diferencia máxima -7 personas en 2022-12 (0.08% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
     "hotel_occupancy_rate_mitur / share_foreign_guests usan la zona combinada 'Romana - Bayahíbe' del cuadro por zonas tradicionales, para que cubran el mismo territorio que hotel_occupancy_rate (ASONAHORES). La versión 'zonas MITUR' del mismo cuadro publica La Romana y Bayahíbe por separado; no se suman aquí porque son tasas y el archivo no da el ponderador.",
     "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_rooms_la_romana 2022-Q1→2026-Q3 (n=19); hotel_rooms_bayahibe 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
@@ -3598,7 +3598,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -3995,7 +3995,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -4089,10 +4089,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -4186,10 +4186,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -4438,7 +4438,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -4687,13 +4687,13 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
    "notes": [
     "lat/lon (19.79, -70.69) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 17 de 57 meses difieren del BCRD; diferencia máxima -22 personas en 2025-05 (0.14% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 17 de 58 meses difieren del BCRD; diferencia máxima -22 personas en 2025-05 (0.14% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
     "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
@@ -5099,7 +5099,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -5193,10 +5193,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -5290,10 +5290,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -5542,7 +5542,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -5791,7 +5791,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
@@ -6202,7 +6202,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -6599,7 +6599,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -6693,10 +6693,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -6790,10 +6790,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -7042,7 +7042,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -7291,13 +7291,13 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
    "notes": [
     "lat/lon (19.26, -69.43) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 9 de 57 meses difieren del BCRD; diferencia máxima -3 personas en 2022-12 (0.05% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 9 de 58 meses difieren del BCRD; diferencia máxima -3 personas en 2022-12 (0.05% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06, 2020-07, 2020-08, 2020-09, 2020-10 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
     "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
@@ -7703,7 +7703,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -8100,7 +8100,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -8497,7 +8497,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -8894,7 +8894,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -8988,10 +8988,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -9085,10 +9085,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -9337,7 +9337,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -9586,13 +9586,13 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
    "notes": [
     "lat/lon (18.48, -69.93) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 57 de 57 meses difieren del BCRD; diferencia máxima +4,523 personas en 2023-07 (2.16% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 58 de 58 meses difieren del BCRD; diferencia máxima +4,523 personas en 2023-07 (2.16% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "MITUR no desglosa La Isabela ni María Montez (los agrupa en 'Resto'), por lo que esos aeropuertos solo se corroboran parcialmente.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
     "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); arrivals_air_nonresident_las_americas 2019-01→2026-10 (n=94); arrivals_air_nonresident_la_isabela 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
@@ -9999,7 +9999,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -10093,10 +10093,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -10190,10 +10190,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -10442,7 +10442,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -10691,7 +10691,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
@@ -11102,7 +11102,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -11499,7 +11499,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -11593,10 +11593,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -11690,10 +11690,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -11942,7 +11942,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -12191,13 +12191,13 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas tradicionales (9 zonas, coinciden con la zonificación de ASONAHORES/BCRD)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
    "notes": [
     "lat/lon (19.45, -70.7) son un punto de referencia aproximado del núcleo turístico del polo, puesto para poder graficar un mapa; NO son coordenadas oficiales ni el centroide del polo turístico definido por ley.",
-    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 25 de 57 meses difieren del BCRD; diferencia máxima -6 personas en 2025-04 (0.01% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
+    "Corroboración MITUR ('Entradas NR por aeropuerto', flujo migratorio, desde 2022-01): 25 de 58 meses difieren del BCRD; diferencia máxima -6 personas en 2025-04 (0.01% del mes). Se publica la serie BCRD (serie larga desde 2019 y fuente de cuentas nacionales); MITUR es indicador adelantado.",
     "hotel_occupancy_rate: los valores 0.0 de 2020-04, 2020-05, 2020-06 son ceros publicados (cierre de la actividad hotelera por COVID-19), no datos faltantes.",
     "Cobertura extraída: arrivals_air_nonresident 2019-01→2026-10 (n=94); hotel_occupancy_rate 2019-01→2026-10 (n=94); hotel_rooms 2022-Q1→2026-Q3 (n=19); hotel_establishments 2022-Q1→2026-Q3 (n=19); hotel_occupancy_rate_mitur 2022-01→2026-09 (n=57); share_foreign_guests 2022-01→2026-09 (n=57)",
     "Series ausentes en este polo: ninguna."
@@ -12251,7 +12251,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes",
       "access_method": "GET directo al .xls por año. Hoja 0: fila de encabezado que empieza con 'Meses'; una columna por zona; filas por mes. Los meses sin publicar vienen vacíos y se omiten; los 0 de abr-jun 2020 (y de algunas zonas en 2020) son ceros reales por cierre de la actividad hotelera.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -12345,10 +12345,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -12442,10 +12442,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -12694,7 +12694,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -12943,7 +12943,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
@@ -13052,10 +13052,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -13149,10 +13149,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -13401,7 +13401,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -13650,7 +13650,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
@@ -13965,7 +13965,7 @@
       "update_frequency": "mensual",
       "release_lag": "~4-8 semanas tras el cierre del mes (jul-2026 publicado en ago-2026)",
       "access_method": "GET directo al .xls por año (2019..año en curso), sin auth, con User-Agent de navegador. Hoja 0: localizar la fila 'NO RESIDENTES' (columna de etiquetas = 1 en 2019-2020, = 0 desde 2021) y leer las filas de aeropuerto hasta la primera fila vacía; columnas ENERO..DICIEMBRE. En el año en curso los meses no publicados aparecen como 0 y se recortan con el último periodo de la serie nacional.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -14059,10 +14059,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -14156,10 +14156,10 @@
       "page_url": "https://situr.mitur.gob.do/estadisticas/descargas/",
       "file_url": "https://wp-situr.mitur.gob.do/wp-content/uploads/estadisticas/mensual/3.%20Hoteles%20y%20habitaciones%20hoteleras%20-%20zonas%20MITUR.xlsx",
       "format": "xlsx",
-      "update_frequency": "trimestral (archivo actualizado 21 de octubre del 2026)",
+      "update_frequency": "trimestral (archivo actualizado 23 de noviembre del 2026)",
       "release_lag": "~5 semanas tras el cierre del trimestre (2026-T2 en el archivo del 5-ago-2026)",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py). Hojas 'Habitaciones por zona' / 'Hoteles por zona': encabezado en la fila 'Año | Trimestre | <zonas>'; el año solo aparece en la fila T1 de cada año, se arrastra hacia abajo. Serie disponible desde 2022-T1.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -14408,7 +14408,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     },
     {
@@ -14657,7 +14657,7 @@
       "update_frequency": "mensual (archivo actualizado 21 de octubre del 2026)",
       "release_lag": "~1-2 semanas tras el cierre del mes",
       "access_method": "Captura manual del .xlsx desde la página de descargas de SITUR (ver README y _situr.py) (versión por zonas MITUR (14 zonas, coinciden con la zonificación del cuadro de habitaciones)). Hojas 'Ocupación por zona' y '% Extranjeros por zona': encabezado 'Año | Mes | <zonas>'; el año solo aparece en la fila de enero y se arrastra hacia abajo; los valores vienen como fracción (0.751) y aquí se expresan en % (75.1). Serie disponible desde 2022-01.",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
      }
     }
    ],
